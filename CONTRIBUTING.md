@@ -32,9 +32,10 @@ git commit -s -m "Add feature"
 ```
 
 Add the trailer to existing commits on your branch with
-`git rebase --signoff <base>` before review (only on a branch you own). The DCO
-workflow in `.github/workflows/dco.yml` checks every commit of a pull request.
-Do not add `Co-Authored-By` trailers to satisfy it.
+`git rebase --signoff <base>` before review (only on a branch you own). The
+[DCO GitHub App](https://github.com/apps/dco) reports a check named `DCO` on
+every pull request. It requires the `Signed-off-by` email to match the commit
+author and skips merge commits and bots. Do not add `Co-Authored-By` trailers to satisfy it.
 
 ## Proposing a change
 

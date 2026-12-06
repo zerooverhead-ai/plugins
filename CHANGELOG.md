@@ -8,8 +8,11 @@ All notable changes are recorded here. Product changes begin only after the
 ### Added
 
 - Add the repository governance files: `AGENTS.md`, `CONTRIBUTING.md`,
-  `SECURITY.md`, `TRADEMARKS.md`, `LICENSE-HEADERS.md`, `NOTICE`, the README,
-  and the DCO workflow (plugins#2).
+  `SECURITY.md`, `TRADEMARKS.md`, `LICENSE-HEADERS.md`, `NOTICE`, and the
+  README (plugins#2).
+- Document the DCO GitHub App check (`DCO`) as the pull request sign-off check (plugins#2).
+- Add `bun run verify`, which lints JSON with Biome and Markdown with
+  markdownlint-cli2 using public npm packages only (plugins#2).
 
 ### Changed
 

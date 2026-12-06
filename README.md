@@ -18,6 +18,17 @@ skills, or agents; Mind serves those.
 The implementation has not started. `zerooverhead-ai/portfolio#456` owns the
 design and `zerooverhead-ai/portfolio#457` owns the plugin implementation.
 
+## Verification
+
+```bash
+bun install && bun run verify
+```
+
+`verify` lints the JSON configuration with Biome and every Markdown file with
+markdownlint-cli2. Both come from the public npm registry, so outside
+contributors can run it. The repository has no plugin manifests yet; manifest
+schema validation is added with `zerooverhead-ai/portfolio#457`.
+
 ## Public repository
 
 Keep credentials, internal addresses, private links, and customer data out of

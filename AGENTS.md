@@ -15,8 +15,8 @@ license: Apache-2.0
 - The plugin installs only the approved Mind connection and hook integration. Do not add rules, skills, agents, or reference files; Mind serves those.
 - Use TypeScript for new code. Do not add standalone scripts or duplicate product behavior in installer shims.
 - This repository is public: no credentials, private links, internal addresses, or customer data in files, tests, examples, or metadata.
-- Contribution, security, trademark, and DCO rules are in the files at the repository root: `CONTRIBUTING.md`, `SECURITY.md`, `TRADEMARKS.md`, `LICENSE-HEADERS.md`, and `.github/workflows/dco.yml`.
+- Contribution, security, trademark, and DCO rules are in the files at the repository root: `CONTRIBUTING.md`, `SECURITY.md`, `TRADEMARKS.md`, `LICENSE-HEADERS.md`. The DCO check is the DCO GitHub App (check name `DCO`).
 
 ## Verification
 
-This repository has no `package.json` yet, so it has no `verify` script. Add one with the first TypeScript code, using direct `bun` lifecycle calls and `bun:test` as the only test runner. Until then a change is checked by the DCO workflow and a review of the Markdown and YAML files.
+Run `bun install && bun run verify`. `verify` uses only public tools (Biome and markdownlint-cli2 from the public npm registry) so outside contributors can run it. Do not add a first-party `@zerooverhead-ai/*` dependency here. Manifest schema validation is added with `zerooverhead-ai/portfolio#457`.

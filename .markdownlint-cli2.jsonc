@@ -1,0 +1,5 @@
+{
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules/**", ".worktrees/**"],
+  "config": { "default": true, "MD013": false }
+}
