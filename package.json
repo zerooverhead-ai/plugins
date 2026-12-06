@@ -1,0 +1,15 @@
+{
+  "name": "zerooverhead-plugins",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Official ZeroOverhead.ai plugin repository for Mind connection and lifecycle hooks.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "lint": "biome ci --error-on-warnings --no-errors-on-unmatched . && markdownlint-cli2",
+    "verify": "bun run lint"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "markdownlint-cli2": "0.24.2"
+  }
+}
