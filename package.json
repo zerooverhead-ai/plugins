@@ -6,7 +6,8 @@
   "license": "Apache-2.0",
   "scripts": {
     "lint": "biome ci --error-on-warnings --no-errors-on-unmatched . && markdownlint-cli2",
-    "verify": "bun run lint"
+    "verify": "bun run lint",
+    "verify:ci": "bun run lint"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
