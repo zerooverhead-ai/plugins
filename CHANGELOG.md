@@ -17,5 +17,7 @@ All notable changes are recorded here. Product changes begin only after the
 
 ### Changed
 
+- Remove the front matter from the root README so the repository page shows no
+  metadata table above the title (plugins#9, portfolio#510).
 - Rebuild `.gitignore` from the standard Node ignore rules plus `.worktrees/`,
   `HANDOFF.md`, and `.DS_Store` (plugins#2).
