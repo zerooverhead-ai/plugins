@@ -1,13 +1,3 @@
----
-asset: user-guide
-status: active
-organization: "ZeroOverhead.ai"
-file: README.md
-module: ZeroOverhead.ai Official Plugins
-copyright: "Copyright 2026 ZeroOverhead.ai"
-license: Apache-2.0
----
-
 # ZeroOverhead.ai Plugins
 
 This is the public repository of ZeroOverhead.ai's official AI-tool plugin

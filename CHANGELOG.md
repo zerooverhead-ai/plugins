@@ -5,6 +5,10 @@ All notable changes are recorded here. Product changes begin only after the
 
 ## Unreleased
 
+### Changed
+
+- Remove the front matter from the root README so the repository page shows no metadata table above the title (plugins#9, portfolio#510).
+
 ### Added
 
 - Add the repository governance files: `AGENTS.md`, `CONTRIBUTING.md`,
