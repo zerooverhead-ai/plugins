@@ -1,0 +1,12 @@
+# File: REUSE.toml
+# Module: Plugins / REUSE Annotations
+# Copyright 2026 ZeroOverhead.ai
+# SPDX-License-Identifier: Apache-2.0
+
+version = 1
+
+[[annotations]]
+path = ["**/*.md", "**/*.json", "**/*.jsonc", "**/*.yaml", "**/*.yml", "**/*.toml", "**/*.lock", "**/NOTICE", "**/.gitignore", "**/.npmrc"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2026 ZeroOverhead.ai"
+SPDX-License-Identifier = "Apache-2.0"
