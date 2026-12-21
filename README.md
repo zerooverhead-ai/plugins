@@ -14,12 +14,11 @@ design and `zerooverhead-ai/portfolio#457` owns the plugin implementation.
 bun install && bun run verify
 ```
 
-`verify` checks JSON and Markdown formatting with Biome and lints every Markdown
-file with markdownlint-cli2 using its default rules. Markdown lines are limited
-to 100 characters, the line width of the organization's shared Biome policy
-(`lineWidth`). Both tools come from the public npm registry, so outside
-contributors can run it. The repository has no plugin manifests yet; manifest
-schema validation is added with `zerooverhead-ai/portfolio#457`.
+`verify` checks JSON and Markdown formatting with Biome, lints Markdown and TSDoc
+headers with `zo-biome`, validates REUSE 3.3 compliance, and checks the BOM and
+tooling declarations. Markdown lines are limited to 100 characters (`lineWidth`).
+The repository has no plugin manifests yet; manifest schema validation is added
+with `zerooverhead-ai/portfolio#457`.
 
 ## Public repository
 
