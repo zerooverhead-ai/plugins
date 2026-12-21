@@ -1,0 +1,9 @@
+# File: mise.toml
+# Module: Plugins / Local Verification Toolchain
+# Copyright 2026 ZeroOverhead.ai
+# SPDX-License-Identifier: Apache-2.0
+
+# Preferred file-header checker from the published Python catalog (bom#201).
+# The extra supplies its text decoder when the pipx backend installs with uv.
+[tools]
+"pipx:reuse" = { version = "6.3.0", extras = "charset-normalizer" }
