@@ -42,15 +42,15 @@
 
     "@typescript/old": ["typescript@6.0.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw=="],
 
-    "@zerooverhead-ai/biome": ["@zerooverhead-ai/biome@0.1.0-rc.20261221020527", "", { "dependencies": { "@cucumber/gherkin": "43.1.1", "@cucumber/messages": "35.0.0", "ajv": "8.20.0", "marked": "18.4.2", "yaml": "2.9.1" }, "bin": { "zo-biome": "dist/cli/zo-biome.js" } }, "sha512-SwX7ipr4jekjaDQcjN5lGMWKxhnPpMGcsyzL9e6MW3LU13kNVPFLZo4MDoRLV6w+jF8xddHaflNy25yzxG8hcg=="],
+    "@zerooverhead-ai/biome": ["@zerooverhead-ai/biome@0.1.0-rc.20261222065631", "", { "dependencies": { "@cucumber/gherkin": "43.1.1", "@cucumber/messages": "35.0.0", "ajv": "8.20.0", "marked": "18.4.2", "yaml": "2.9.1" }, "bin": { "zo-biome": "dist/cli/zo-biome.js" } }, "sha512-gAMcpZaRGXcBTjafaq6VJ6T5htSODhTCAXeHKXsuVOJiOxeDLYGSpa2Hgo6senrUyDU+F8XNOt1iTwXWI2P/xg=="],
 
     "@zerooverhead-ai/bom-node": ["@zerooverhead-ai/bom-node@0.1.0-rc.20261221012349", "", { "dependencies": { "semver": "7.8.6", "yaml": "2.9.1" }, "bin": { "bom-node": "dist/bom-node.js" } }, "sha512-dSUeblzP/3DZzYCD1aKjACaC1Qb2zK4cGHdaS2ZeFZSp711FvlispBF41V8NDPWWuOr/JDadUyxP0rlbvvHsuA=="],
 
     "@zerooverhead-ai/bom-platform": ["@zerooverhead-ai/bom-platform@0.1.0-rc.20261221012349", "", {}, "sha512-vArDkLUxbfOdczaf7Tf7gkQggb0MNzrPb5LK5LP/9u4q7AkiZRDC6TUngBbRKcegRczlGFGD56+nq+DJ8rqGAQ=="],
 
-    "@zerooverhead-ai/closed-data": ["@zerooverhead-ai/closed-data@0.1.0-rc.20261221020527", "", {}, "sha512-nfC7uHLFvHZoCM7OSjCvc9ZBS4Hwmq8F2sj2e5evDOKfA7Nrmmq2bCa6U0tzwrlulUVmbZc6Zc87Csc9RVzrfA=="],
+    "@zerooverhead-ai/closed-data": ["@zerooverhead-ai/closed-data@0.1.0-rc.20261222065631", "", {}, "sha512-WYSngai72iGw08X1GlHd6PQ23iVvO7cwcVwdhCvCAT5pFYQQWPzlhiXfrH1whXejKJC4y4ej9AzmoYcLrvrySQ=="],
 
-    "@zerooverhead-ai/tooling": ["@zerooverhead-ai/tooling@0.1.0-rc.20261221020527", "", { "dependencies": { "@zerooverhead-ai/closed-data": "0.1.0-rc.20261221020527", "effect": "4.2.1", "semver": "7.8.6", "smol-toml": "1.9.1", "ts6": "npm:@typescript/typescript6@6.0.2" }, "peerDependencies": { "@zerooverhead-ai/bom-node": "^0.1.0-0" }, "optionalPeers": ["@zerooverhead-ai/bom-node"], "bin": { "zo-tooling": "dist/zo-tooling.js" } }, "sha512-+/+kWIxNgeQxhzL/YNvvWC4oYKP09tZhGSDkNUtO/dnGIrAbq6uQ5KarPKHCDWydyXdLTtymxE65IQMtH08J8w=="],
+    "@zerooverhead-ai/tooling": ["@zerooverhead-ai/tooling@0.1.0-rc.20261222065631", "", { "dependencies": { "@zerooverhead-ai/closed-data": "0.1.0-rc.20261222065631", "effect": "4.2.1", "semver": "7.8.6", "smol-toml": "1.9.1", "ts6": "npm:@typescript/typescript6@6.0.2" }, "peerDependencies": { "@zerooverhead-ai/bom-node": "^0.1.0-0" }, "optionalPeers": ["@zerooverhead-ai/bom-node"], "bin": { "zo-tooling": "dist/zo-tooling.js" } }, "sha512-E7bCHqxiQ5dTOAYRp9AR2dmE3h/shmGniAOOGXgG246PxUZum2toNztEPhRVNCdzzbmWviWVheYc2d2ZLRJfaA=="],
 
     "ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
 
