@@ -1,13 +1,3 @@
----
-asset: operator-guide
-status: active
-organization: "ZeroOverhead.ai"
-file: TRADEMARKS.md
-module: GitHub / Organization Trademark Policy
-copyright: "Copyright 2026 ZeroOverhead.ai"
-license: Apache-2.0
----
-
 # Trademark policy
 
 This policy covers the names **ZeroOverhead.ai**, **ZeroOverhead**, **Engram**,
