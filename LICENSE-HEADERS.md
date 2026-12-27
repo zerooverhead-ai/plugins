@@ -1,13 +1,3 @@
----
-asset: operator-guide
-status: active
-organization: "ZeroOverhead.ai"
-file: LICENSE-HEADERS.md
-module: GitHub / Organization License Header Forms
-copyright: "Copyright 2026 ZeroOverhead.ai"
-license: Apache-2.0
----
-
 # License header forms
 
 All ZeroOverhead.ai files use the Apache License 2.0 and one copyright notice,
@@ -16,13 +6,16 @@ or `@maintainer` fields.
 
 - **JSDoc / TSDoc file header**: `@copyright Copyright 2026 ZeroOverhead.ai`
   and `@license SPDX-License-Identifier: Apache-2.0`
-- **Markdown frontmatter**: `copyright: "Copyright 2026 ZeroOverhead.ai"` and
+- **Markdown frontmatter** (files a tool reads it from, such as specifications, proposals and skill, agent and rule definitions): `copyright: "Copyright 2026 ZeroOverhead.ai"` and
   `license: Apache-2.0`
 - **HTML-comment, hash, and other comment headers**:
   `Copyright 2026 ZeroOverhead.ai` and `SPDX-License-Identifier: Apache-2.0`
 - **`package.json`, plugin and registry manifests, schemas, pyproject**:
   `"license": "Apache-2.0"` (every `package.json` carries the field)
 - **Docker / OCI label**: `org.opencontainers.image.licenses` = `Apache-2.0`
+
+README files and documentation pages carry no header. The repository's
+`REUSE.toml` records their copyright and license.
 
 ## Repository files
 

@@ -1,13 +1,3 @@
----
-asset: user-guide
-status: active
-organization: "ZeroOverhead.ai"
-file: CONTRIBUTING.md
-module: ZeroOverhead.ai Plugins / Contributing
-copyright: "Copyright 2026 ZeroOverhead.ai"
-license: Apache-2.0
----
-
 # Contributing
 
 These rules follow the ZeroOverhead.ai organization contribution policy. This
@@ -54,8 +44,9 @@ verification; read it before changing code.
 
 ## File headers
 
-New source and documentation files carry the Apache-2.0 header forms in
-[LICENSE-HEADERS.md](LICENSE-HEADERS.md).
+New source files carry the Apache-2.0 header forms in
+[LICENSE-HEADERS.md](LICENSE-HEADERS.md). README files and documentation pages
+carry no header; `REUSE.toml` records their copyright and license.
 
 ## Trademarks and security
 
