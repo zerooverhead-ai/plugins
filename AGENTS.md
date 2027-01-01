@@ -30,5 +30,5 @@ license: Apache-2.0
 
 Run `bun install && bun run verify`. `verify` runs Biome CI, `zo-biome markdown`,
 REUSE license/header checks (`mise exec -- reuse lint`), TSDoc/conformance checks,
-`bom-node check`, and `zo-tooling check`. Manifest schema validation is added with
+`bom-node check`, `zo-tooling check`, and `zo-tooling lock portable`. Manifest schema validation is added with
 `zerooverhead-ai/portfolio#457`.
