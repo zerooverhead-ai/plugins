@@ -17,6 +17,9 @@ All notable changes are recorded here. Product changes begin only after the
 
 ### Changed
 
+- Adopt BOM `0.1.0-rc.20261231221226` and development tooling (`biome` and `tooling`)
+  `0.1.0-rc.20270101123531`. `bun run verify` now also checks that `bun.lock` is portable, and
+  `verify:ci` runs the same checks as `verify` (plugins#16).
 - Remove the front matter from the root README so the repository page shows no
   metadata table above the title (plugins#9, portfolio#510).
 - Rebuild `.gitignore` from the standard Node ignore rules plus `.worktrees/`,

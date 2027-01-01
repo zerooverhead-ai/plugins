@@ -16,7 +16,7 @@ bun install && bun run verify
 
 `verify` checks JSON and Markdown formatting with Biome, lints Markdown and TSDoc
 headers with `zo-biome`, validates REUSE 3.3 compliance, and checks the BOM and
-tooling declarations. Markdown lines are limited to 100 characters (`lineWidth`).
+tooling declarations, names and the portability of `bun.lock`. Markdown lines are limited to 100 characters (`lineWidth`).
 The repository has no plugin manifests yet; manifest schema validation is added
 with `zerooverhead-ai/portfolio#457`.
 

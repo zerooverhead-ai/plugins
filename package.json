@@ -22,14 +22,15 @@
     "check:biome-conformance": "zo-biome conformance .",
     "check:bom": "bom-node check",
     "check:tooling": "zo-tooling check",
-    "verify": "bun run lint:ci && bun run lint:markdown && bun run lint:reuse && bun run check:tsdoc && bun run check:biome-conformance && bun run check:bom && bun run check:tooling",
-    "verify:ci": "bun run lint:ci && bun run lint:markdown && bun run lint:reuse && bun run check:tsdoc && bun run check:biome-conformance && bun run check:bom && bun run check:tooling"
+    "check:lock-portable": "zo-tooling lock portable --scope @zerooverhead-ai/",
+    "verify": "bun run --parallel lint:ci lint:markdown lint:reuse check:tsdoc check:biome-conformance check:bom check:tooling check:lock-portable",
+    "verify:ci": "bun run verify"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@zerooverhead-ai/biome": "snapshot",
-    "@zerooverhead-ai/bom-node": "0.1.0-rc.20261221012349",
-    "@zerooverhead-ai/bom-platform": "0.1.0-rc.20261221012349",
+    "@zerooverhead-ai/bom-node": "0.1.0-rc.20261231221226",
+    "@zerooverhead-ai/bom-platform": "0.1.0-rc.20261231221226",
     "@zerooverhead-ai/tooling": "snapshot"
   },
   "zoTooling": {
